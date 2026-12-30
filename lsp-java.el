@@ -38,9 +38,12 @@
 (require 'f)
 (require 'request)
 (require 'cl-lib)
+(require 'xml)
 
 ;; Compiler pacifier
 (defvar java-ts-mode-indent-offset)
+(declare-function dap-debug "dap-mode" (debug-args))
+(declare-function dap-register-debug-template "dap-mode" (configuration-name configuration-settings))
 
 (defgroup lsp-java nil
   "JDT emacs frontend."
